@@ -43,7 +43,7 @@ const getDateTime = (timezone) => {
   return formatter.format(curDate);
 };
 
-let city = "pune";
+let city = "Hyderabad";
 
 citySearch.addEventListener("submit", (e) => {
   e.preventDefault();
